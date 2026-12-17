@@ -5,7 +5,9 @@ COPY src/ src/
 COPY web/ web/
 COPY db/ db/
 RUN apt-get update && apt-get install -y --no-install-recommends pkg-config libssl-dev \
-    && cargo build --release --locked
+    && cargo build --release --locked \
+        --config 'source.crates-io.replace-with="rsproxy-sparse"' \
+        --config 'source.rsproxy-sparse.registry="sparse+https://rsproxy.cn/index/"'
 
 FROM debian:bookworm-slim
 RUN apt-get update && apt-get install -y --no-install-recommends libssl3 \
