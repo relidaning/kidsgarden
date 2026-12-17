@@ -12,7 +12,9 @@ const mathLesson = (() => {
       drill: "Work each one out, then explain your strategy aloud or with objects.",
       level: level => `Level ${level}`, progress: (step, total) => `${step} of ${total}`,
       step: (first, next) => `Work from left to right. First make ${first}, then ${next}.`,
-      add: (a, b) => `Start at ${a}. Count forward ${b}, or add tens and then ones.`,
+      add: (a, b) => Number(b) < 10
+        ? `Start at ${a} and count forward ${b} steps.`
+        : `Start at ${a}. Add the tens first, then the ones.`,
       sub: (a, b) => Number(b) < 10
         ? `Start at ${a} and count back ${b} steps.`
         : `Start at ${a}. Subtract the tens first, then the ones.`,
@@ -30,7 +32,9 @@ const mathLesson = (() => {
       drill: "先算一算，再用语言或小物件展示你的方法。",
       level: level => `第 ${level} 关`, progress: (step, total) => `第 ${step} / ${total} 题`,
       step: (first, next) => `从左往右算。先算出 ${first}，再${next}。`,
-      add: (a, b) => `从 ${a} 开始，往前数 ${b}，也可以先加十位，再加个位。`,
+      add: (a, b) => Number(b) < 10
+        ? `从 ${a} 开始，往前数 ${b} 步。`
+        : `从 ${a} 开始，先加上整十的部分，再加上剩下的个位数。`,
       sub: (a, b) => Number(b) < 10
         ? `从 ${a} 开始，往回数 ${b} 步。`
         : `从 ${a} 开始，先减去整十的部分，再减去剩下的个位数。`,
