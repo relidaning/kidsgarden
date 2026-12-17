@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#f8f7ff">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/png" href="/icons/favicon.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <title>kidsgarden</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/account.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" data-view="home"><img class="brand-mark" src="/icons/icon-192.png" width="40" height="40" alt=""><span data-t="brand">kidsgarden</span></a>
+      <button id="sign-out" type="button" hidden>Sign out</button>
+    </div>
+  </header>
+  <section id="account-panel" class="card account-panel">
+    <p id="account-status" role="status">Connecting to kidsgarden…</p>
+    <form id="account-form" hidden>
+      <h1 id="account-title">Sign in</h1>
+      <label for="username" id="username-label">Username</label>
+      <input id="username" name="username" autocomplete="username" required>
+      <label for="password" id="password-label">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <label id="import-option" hidden><input type="checkbox" name="import"> <span id="import-label">Import learning records from this browser</span></label>
+      <div class="account-actions">
+        <button id="account-submit" type="submit">Sign in</button>
+        <button id="account-switch" type="button">Create an account</button>
+      </div>
+    </form>
+  </section>
+  <div id="sync-notice" class="card account-panel" hidden>
+    <p id="sync-status" role="alert"></p>
+    <button id="sync-action" type="button">Retry</button>
+  </div>
+  <main id="main" tabindex="-1" hidden>
+    <p id="page-error" class="error" role="alert" hidden></p>
+    <section id="settings" hidden>
+      <h1 data-t="settings">Settings</h1>
+      <div class="settings-grid">
+        <div class="card">
+          <h2 data-t="practice">Practice</h2>
+          <label for="count" data-t="count">Number of questions</label>
+          <div class="count-row">
+            <input id="count" type="number" inputmode="numeric" pattern="[0-9]*" min="1" max="100" value="10" required>
+            <div class="presets">
+              <button type="button" data-count="5">5</button>
+              <button type="button" data-count="10">10</button>
+              <button type="button" data-count="20">20</button>
+            </div>
+          </div>
+          <label for="difficulty" data-t="difficulty">Difficulty</label>
+          <select id="difficulty"></select>
+          <p id="level-rule" class="muted"></p>
+        </div>
+        <div class="card">
+          <h2 data-t="language">Language</h2>
+          <label for="language" class="sr-only" data-t="language">Language</label>
+          <select id="language"><option value="en">English</option><option value="zh-CN">简体中文</option></select>
+        </div>
+        <form id="streak-settings" class="card">
+          <h2 data-t="wrongBook">Wrong Book</h2>
+          <label for="streak-target" data-t="streakTarget">Correct answers in a row</label>
+          <p id="streak-help" class="muted" data-t="streakHelp">A mistake resets the streak. The target applies on the next correct retry.</p>
+          <div class="count-row streak-controls">
+            <input id="streak-target" type="number" inputmode="numeric" pattern="[0-9]*" min="1" max="20" value="3" aria-describedby="streak-help" required>
+            <button type="submit" data-t="save">Save</button>
+          </div>
+          <p id="save-status" role="status" hidden data-t="saved">Saved</p>
+        </form>
+      </div>
+    </section>
+    <section id="home">
+      <div class="hero garden-hero">
+        <div><h1 data-t="title">Learn, play, and explore</h1><p data-t="heroIntro">Explore letters, numbers, and new interests at your own pace.</p></div>
+        <div class="tiles" aria-hidden="true"><b>Aa</b><b>7</b><b>🌱</b></div>
+      </div>
+      <div class="home-courses">
+        <article class="card subject-card">
+        <button type="button" class="home-course" data-view="english">
+          <span class="home-course-icon" aria-hidden="true">Aa</span>
+          <span><strong data-t="englishTab">English Learning</strong><small data-t="englishIntro">Start with the alphabet, then learn words and speak along.</small><span class="course-progress" id="home-english-progress"></span></span>
+          <span class="home-course-arrow" aria-hidden="true">›</span>
+        </button>
+          <button type="button" id="home-new-english" class="subject-new" data-t="newRound" hidden>Start new round</button>
+        </article>
+        <article class="card subject-card">
+        <button type="button" class="home-course" data-view="math">
+          <span class="home-course-icon math-icon" aria-hidden="true">1+2</span>
+          <span><strong data-t="mathTab">Math Learning</strong><small data-t="mathIntro">Practice numbers, addition, subtraction, and more.</small><span class="course-progress" id="home-math-progress"></span></span>
+          <span class="home-course-arrow" aria-hidden="true">›</span>
+        </button>
+          <button type="button" id="home-new-math" class="subject-new" data-t="newRound" hidden>Start new round</button>
+        </article>
+      </div>
+      <div class="practice-actions home-actions">
+        <button type="button" data-view="wrong-book"><span aria-hidden="true">▤</span> <span data-t="wrongBook">Wrong Book</span></button>
+        <button type="button" id="install-app" data-t="install" hidden>Install app</button>
+      </div>
+    </section>
+    <section id="math-header" class="math-heading" hidden>
+      <h1 data-t="mathTab">Math Learning</h1>
+      <p id="math-time" class="muted" hidden></p>
+      
+    </section>
+    <section id="setup" class="card" hidden>
+      <h2 data-t="mathTitle">Mental math practice</h2>
+      <p id="round-config" class="muted"></p>
+      <form id="start"><button class="primary" data-t="startLesson">Start 30-minute lesson</button></form>
+    </section>
+    <section id="math-lesson" class="card" hidden aria-label="Math lesson"></section>
+    <section id="english" hidden aria-labelledby="english-title">
+      <div class="english-header">
+        <div><h1 id="english-title" data-t="englishTitle">English Learning</h1>
+        <p id="english-total" class="muted"></p>
+        <p id="english-time" class="muted" hidden></p></div>
+        <button id="english-menu" type="button" hidden></button>
+      </div>
+      <div id="english-content"></div>
+    </section>
+    <section id="quiz" class="card quiz" hidden>
+      <div class="quiz-top"><span id="quiz-level"></span><span id="position"></span></div>
+      <progress id="progress"></progress>
+      <h1 id="problem"></h1>
+      <form id="answer">
+        <label for="value" data-t="yourAnswer">Your answer</label>
+        <input id="value" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="10" autocomplete="off" enterkeyhint="done" required>
+        <button class="primary wide" id="check" data-t="check">Check answer</button>
+      </form>
+      <p id="feedback" role="status" hidden></p>
+      <button class="primary wide" type="button" id="next" hidden></button>
+    </section>
+    <section id="summary" class="card quiz" hidden>
+      <h1 data-t="complete">Round complete!</h1>
+      <p id="result"></p>
+      <p id="promotion" hidden></p>
+      <button type="button" class="primary wide" id="again" data-t="again">Practice again</button>
+    </section>
+    <section id="wrong-book" hidden>
+      <h1 data-t="wrongBook">Wrong Book</h1>
+      <div id="english-wrong"></div>
+      <h2 data-t="mathTitle">Mental math practice</h2>
+      <p id="book-intro" class="muted"></p>
+      <div id="book-list">
+        <p id="book-pass-done" role="status" data-t="bookPassDone" hidden>Review complete.</p>
+        <button type="button" class="primary" id="start-review" data-t="startReview" hidden>Start review</button>
+        <div id="wrong-items"></div>
+        <div class="pagination">
+          <button id="book-prev" type="button" data-t="previous" hidden>Previous page</button>
+          <button id="book-next" type="button" data-t="older" hidden>Next page</button>
+        </div>
+      </div>
+      <div class="card quiz" id="book-quiz" hidden>
+        <div class="quiz-top"><span id="book-streak"></span><span id="book-position"></span></div>
+        <h2 id="book-problem"></h2>
+        <form id="book-answer">
+          <label for="book-value" data-t="yourAnswer">Your answer</label>
+          <input id="book-value" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="9" autocomplete="off" enterkeyhint="done" required>
+          <button class="primary wide" data-t="check">Check answer</button>
+        </form>
+        <p id="book-feedback" role="status" hidden></p>
+        <div class="practice-actions review-actions">
+          <button type="button" class="primary" id="next-review" data-t="next" hidden>Next question</button>
+          <button type="button" id="back-to-book" data-t="backToBook">Back to Wrong Book</button>
+        </div>
+      </div>
+    </section>
+    <section id="stats" hidden>
+      <h1 data-t="stats">Statistics</h1>
+      <div id="english-stats"></div>
+      <h2 data-t="mathTitle">Mental math practice</h2>
+      <div class="metrics" id="metrics"></div>
+      <div class="chart-grid">
+        <section class="card" aria-labelledby="daily-heading">
+          <h2 id="daily-heading" data-t="daily">Daily practice</h2>
+          <p class="muted chart-caption" data-t="dailyRange">Last 7 days · UTC</p>
+          <div id="daily-chart" class="daily-chart"></div>
+          <p id="daily-detail" class="chart-detail" aria-live="polite"></p>
+          <div class="legend"><span data-t="correctLabel">Correct</span><span data-t="incorrectLabel">Incorrect</span></div>
+        </section>
+        <section class="card" aria-labelledby="operations-heading">
+          <h2 id="operations-heading" data-t="operations">Accuracy by operation</h2>
+          <p class="muted chart-caption" data-t="allRounds">All completed rounds</p>
+          <div id="operation-chart"></div>
+        </section>
+      </div>
+      <div class="card"><h2 data-t="progress">Level progress</h2><ol id="levels"></ol></div>
+    </section>
+    <section id="history" hidden>
+      <h1 data-t="history">Practice log</h1>
+      <div id="english-log"></div>
+      <h2 data-t="mathTitle">Mental math practice</h2>
+      <div id="entries"></div>
+      <div class="pagination">
+        <button id="previous-page" type="button" data-t="previous" hidden>Previous page</button>
+        <button id="next-page" type="button" data-t="older" hidden>Next page</button>
+      </div>
+    </section>
+  </main>
+  <div id="correct-burst" class="correct-burst" aria-hidden="true" hidden></div>
+  <nav class="bottom-nav" aria-label="Main navigation" id="navigation" hidden>
+    <div class="tab-list">
+      <button type="button" data-view="home"><span aria-hidden="true">＋</span><span data-t="practice">Practice</span></button>
+      <button type="button" data-view="stats"><span aria-hidden="true">▥</span><span data-t="statsTab">Stats</span></button>
+      <button type="button" data-view="history"><span aria-hidden="true">☷</span><span data-t="historyTab">Log</span></button>
+      <button type="button" data-view="settings"><span aria-hidden="true">⚙</span><span data-t="settings">Settings</span></button>
+    </div>
+  </nav>
+</body>
+</html>

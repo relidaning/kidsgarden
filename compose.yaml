@@ -1,0 +1,12 @@
+services:
+  kidsgarden:
+    build: .
+    ports:
+      - "3010:3010"
+    volumes:
+      - practice-data:/data
+      - ./logs:/logs
+    restart: unless-stopped
+
+volumes:
+  practice-data:

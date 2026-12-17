@@ -1,0 +1,1279 @@
+[
+  {
+    "stage": 0,
+    "title": [
+      "A–D",
+      "A–D"
+    ],
+    "cards": [
+      {
+        "letter": "A",
+        "word": "apple",
+        "picture": "🍎",
+        "meaning": "苹果"
+      },
+      {
+        "letter": "B",
+        "word": "ball",
+        "picture": "⚽",
+        "meaning": "球"
+      },
+      {
+        "letter": "C",
+        "word": "cat",
+        "picture": "🐱",
+        "meaning": "猫"
+      },
+      {
+        "letter": "D",
+        "word": "dog",
+        "picture": "🐶",
+        "meaning": "狗"
+      }
+    ]
+  },
+  {
+    "stage": 0,
+    "title": [
+      "E–H",
+      "E–H"
+    ],
+    "cards": [
+      {
+        "letter": "E",
+        "word": "egg",
+        "picture": "🥚",
+        "meaning": "鸡蛋"
+      },
+      {
+        "letter": "F",
+        "word": "fish",
+        "picture": "🐟",
+        "meaning": "鱼"
+      },
+      {
+        "letter": "G",
+        "word": "goat",
+        "picture": "🐐",
+        "meaning": "山羊"
+      },
+      {
+        "letter": "H",
+        "word": "hat",
+        "picture": "🧢",
+        "meaning": "帽子"
+      }
+    ]
+  },
+  {
+    "stage": 0,
+    "title": [
+      "I–L",
+      "I–L"
+    ],
+    "cards": [
+      {
+        "letter": "I",
+        "word": "igloo",
+        "picture": "🧊🏠",
+        "meaning": "冰屋"
+      },
+      {
+        "letter": "J",
+        "word": "juice",
+        "picture": "🧃",
+        "meaning": "果汁"
+      },
+      {
+        "letter": "K",
+        "word": "kite",
+        "picture": "🪁",
+        "meaning": "风筝"
+      },
+      {
+        "letter": "L",
+        "word": "leaf",
+        "picture": "🍃",
+        "meaning": "叶子"
+      }
+    ]
+  },
+  {
+    "stage": 0,
+    "title": [
+      "M–P",
+      "M–P"
+    ],
+    "cards": [
+      {
+        "letter": "M",
+        "word": "moon",
+        "picture": "🌙",
+        "meaning": "月亮"
+      },
+      {
+        "letter": "N",
+        "word": "nest",
+        "picture": "🪺",
+        "meaning": "鸟巢"
+      },
+      {
+        "letter": "O",
+        "word": "octopus",
+        "picture": "🐙",
+        "meaning": "章鱼"
+      },
+      {
+        "letter": "P",
+        "word": "pig",
+        "picture": "🐷",
+        "meaning": "猪"
+      }
+    ]
+  },
+  {
+    "stage": 0,
+    "title": [
+      "Q–T",
+      "Q–T"
+    ],
+    "cards": [
+      {
+        "letter": "Q",
+        "word": "queen",
+        "picture": "👸",
+        "meaning": "女王"
+      },
+      {
+        "letter": "R",
+        "word": "rabbit",
+        "picture": "🐰",
+        "meaning": "兔子"
+      },
+      {
+        "letter": "S",
+        "word": "sun",
+        "picture": "☀️",
+        "meaning": "太阳"
+      },
+      {
+        "letter": "T",
+        "word": "tiger",
+        "picture": "🐯",
+        "meaning": "老虎"
+      }
+    ]
+  },
+  {
+    "stage": 0,
+    "title": [
+      "U–X",
+      "U–X"
+    ],
+    "cards": [
+      {
+        "letter": "U",
+        "word": "umbrella",
+        "picture": "☂️",
+        "meaning": "雨伞"
+      },
+      {
+        "letter": "V",
+        "word": "van",
+        "picture": "🚐",
+        "meaning": "厢式车"
+      },
+      {
+        "letter": "W",
+        "word": "whale",
+        "picture": "🐋",
+        "meaning": "鲸鱼"
+      },
+      {
+        "letter": "X",
+        "word": "x-ray",
+        "picture": "🩻",
+        "meaning": "X 光片"
+      }
+    ]
+  },
+  {
+    "stage": 0,
+    "title": [
+      "Y–Z",
+      "Y–Z"
+    ],
+    "cards": [
+      {
+        "letter": "Y",
+        "word": "yo-yo",
+        "picture": "🪀",
+        "meaning": "悠悠球"
+      },
+      {
+        "letter": "Z",
+        "word": "zebra",
+        "picture": "🦓",
+        "meaning": "斑马"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "First sounds",
+      "开头的音"
+    ],
+    "cards": [
+      {
+        "word": "moon",
+        "picture": "🌙",
+        "meaning": "月亮",
+        "highlight": "m"
+      },
+      {
+        "word": "sun",
+        "picture": "☀️",
+        "meaning": "太阳",
+        "highlight": "s"
+      },
+      {
+        "word": "fish",
+        "picture": "🐟",
+        "meaning": "鱼",
+        "highlight": "f"
+      },
+      {
+        "word": "leaf",
+        "picture": "🍃",
+        "meaning": "叶子",
+        "highlight": "l"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short a · -at",
+      "短元音 a · -at"
+    ],
+    "cards": [
+      {
+        "word": "cat",
+        "picture": "🐱",
+        "meaning": "猫",
+        "highlight": "at"
+      },
+      {
+        "word": "hat",
+        "picture": "🧢",
+        "meaning": "帽子",
+        "highlight": "at"
+      },
+      {
+        "word": "bat",
+        "picture": "🦇",
+        "meaning": "蝙蝠",
+        "highlight": "at"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short e · -en",
+      "短元音 e · -en"
+    ],
+    "cards": [
+      {
+        "word": "hen",
+        "picture": "🐔",
+        "meaning": "母鸡",
+        "highlight": "en"
+      },
+      {
+        "word": "pen",
+        "picture": "🖊️",
+        "meaning": "钢笔",
+        "highlight": "en"
+      },
+      {
+        "word": "ten",
+        "picture": "🔟",
+        "meaning": "十",
+        "highlight": "en"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short i · -ig",
+      "短元音 i · -ig"
+    ],
+    "cards": [
+      {
+        "word": "pig",
+        "picture": "🐷",
+        "meaning": "猪",
+        "highlight": "ig"
+      },
+      {
+        "word": "wig",
+        "picture": "👩‍🦱",
+        "meaning": "假发",
+        "highlight": "ig"
+      },
+      {
+        "word": "dig",
+        "picture": "⛏️",
+        "meaning": "挖",
+        "highlight": "ig"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short o · -ot",
+      "短元音 o · -ot"
+    ],
+    "cards": [
+      {
+        "word": "pot",
+        "picture": "🍲",
+        "meaning": "锅",
+        "highlight": "ot"
+      },
+      {
+        "word": "dot",
+        "picture": "🔴",
+        "meaning": "圆点",
+        "highlight": "ot"
+      },
+      {
+        "word": "hot",
+        "picture": "🥵",
+        "meaning": "热",
+        "highlight": "ot"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short u · -un",
+      "短元音 u · -un"
+    ],
+    "cards": [
+      {
+        "word": "sun",
+        "picture": "☀️",
+        "meaning": "太阳",
+        "highlight": "un"
+      },
+      {
+        "word": "run",
+        "picture": "🏃",
+        "meaning": "跑",
+        "highlight": "un"
+      },
+      {
+        "word": "fun",
+        "picture": "🎉",
+        "meaning": "好玩",
+        "highlight": "un"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Animals",
+      "动物"
+    ],
+    "cards": [
+      {
+        "word": "cat",
+        "picture": "🐱",
+        "meaning": "猫"
+      },
+      {
+        "word": "dog",
+        "picture": "🐶",
+        "meaning": "狗"
+      },
+      {
+        "word": "fish",
+        "picture": "🐟",
+        "meaning": "鱼"
+      },
+      {
+        "word": "rabbit",
+        "picture": "🐰",
+        "meaning": "兔子"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Colors",
+      "颜色"
+    ],
+    "cards": [
+      {
+        "word": "red",
+        "picture": "🔴",
+        "meaning": "红色"
+      },
+      {
+        "word": "blue",
+        "picture": "🔵",
+        "meaning": "蓝色"
+      },
+      {
+        "word": "yellow",
+        "picture": "🟡",
+        "meaning": "黄色"
+      },
+      {
+        "word": "green",
+        "picture": "🟢",
+        "meaning": "绿色"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Numbers 1–5",
+      "数字 1–5"
+    ],
+    "cards": [
+      {
+        "word": "one",
+        "picture": "1️⃣",
+        "meaning": "一"
+      },
+      {
+        "word": "two",
+        "picture": "2️⃣",
+        "meaning": "二"
+      },
+      {
+        "word": "three",
+        "picture": "3️⃣",
+        "meaning": "三"
+      },
+      {
+        "word": "four",
+        "picture": "4️⃣",
+        "meaning": "四"
+      },
+      {
+        "word": "five",
+        "picture": "5️⃣",
+        "meaning": "五"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Food and drink",
+      "食物和饮料"
+    ],
+    "cards": [
+      {
+        "word": "apple",
+        "picture": "🍎",
+        "meaning": "苹果"
+      },
+      {
+        "word": "banana",
+        "picture": "🍌",
+        "meaning": "香蕉"
+      },
+      {
+        "word": "milk",
+        "picture": "🥛",
+        "meaning": "牛奶"
+      },
+      {
+        "word": "water",
+        "picture": "💧",
+        "meaning": "水"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "Say hello",
+      "打招呼"
+    ],
+    "cards": [
+      {
+        "word": "Hello!",
+        "picture": "👋",
+        "meaning": "你好！"
+      },
+      {
+        "word": "Good morning!",
+        "picture": "🌅",
+        "meaning": "早上好！"
+      },
+      {
+        "word": "Goodbye!",
+        "picture": "🚪",
+        "meaning": "再见！"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "Ask politely",
+      "礼貌用语"
+    ],
+    "cards": [
+      {
+        "word": "Water, please.",
+        "picture": "💧",
+        "meaning": "请给我水。"
+      },
+      {
+        "word": "Help, please.",
+        "picture": "🙋",
+        "meaning": "请帮帮我。"
+      },
+      {
+        "word": "Thank you!",
+        "picture": "🙏",
+        "meaning": "谢谢！"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "Talk about pictures",
+      "看图说话"
+    ],
+    "cards": [
+      {
+        "word": "I see a cat.",
+        "picture": "🐱",
+        "meaning": "我看到一只猫。"
+      },
+      {
+        "word": "I see a red ball.",
+        "picture": "🔴⚽",
+        "meaning": "我看到一个红球。"
+      },
+      {
+        "word": "I see two dogs.",
+        "picture": "🐶🐶",
+        "meaning": "我看到两只狗。"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short a · -an",
+      "短元音 a · -an"
+    ],
+    "cards": [
+      {
+        "word": "fan",
+        "picture": "🪭",
+        "meaning": "扇子",
+        "highlight": "an"
+      },
+      {
+        "word": "pan",
+        "picture": "🍳",
+        "meaning": "平底锅",
+        "highlight": "an"
+      },
+      {
+        "word": "van",
+        "picture": "🚐",
+        "meaning": "厢式车",
+        "highlight": "an"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short a · -ap",
+      "短元音 a · -ap"
+    ],
+    "cards": [
+      {
+        "word": "cap",
+        "picture": "🧢",
+        "meaning": "帽子",
+        "highlight": "ap"
+      },
+      {
+        "word": "map",
+        "picture": "🗺️",
+        "meaning": "地图",
+        "highlight": "ap"
+      },
+      {
+        "word": "nap",
+        "picture": "😴",
+        "meaning": "小睡",
+        "highlight": "ap"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short e · -et",
+      "短元音 e · -et"
+    ],
+    "cards": [
+      {
+        "word": "net",
+        "picture": "🥅",
+        "meaning": "网",
+        "highlight": "et"
+      },
+      {
+        "word": "pet",
+        "picture": "🐕",
+        "meaning": "宠物",
+        "highlight": "et"
+      },
+      {
+        "word": "wet",
+        "picture": "💦",
+        "meaning": "湿",
+        "highlight": "et"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short i · -it",
+      "短元音 i · -it"
+    ],
+    "cards": [
+      {
+        "word": "sit",
+        "picture": "🪑",
+        "meaning": "坐",
+        "highlight": "it"
+      },
+      {
+        "word": "kit",
+        "picture": "🧰",
+        "meaning": "工具包",
+        "highlight": "it"
+      },
+      {
+        "word": "hit",
+        "picture": "🏏",
+        "meaning": "击打",
+        "highlight": "it"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short o · -op",
+      "短元音 o · -op"
+    ],
+    "cards": [
+      {
+        "word": "mop",
+        "picture": "🪣",
+        "meaning": "拖把",
+        "highlight": "op"
+      },
+      {
+        "word": "hop",
+        "picture": "🐇",
+        "meaning": "蹦跳",
+        "highlight": "op"
+      },
+      {
+        "word": "top",
+        "picture": "🔝",
+        "meaning": "顶部",
+        "highlight": "op"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Short u · -ug",
+      "短元音 u · -ug"
+    ],
+    "cards": [
+      {
+        "word": "bug",
+        "picture": "🐛",
+        "meaning": "小虫",
+        "highlight": "ug"
+      },
+      {
+        "word": "mug",
+        "picture": "☕",
+        "meaning": "马克杯",
+        "highlight": "ug"
+      },
+      {
+        "word": "hug",
+        "picture": "🫂",
+        "meaning": "拥抱",
+        "highlight": "ug"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Two letters · sh",
+      "字母组合 sh"
+    ],
+    "cards": [
+      {
+        "word": "ship",
+        "picture": "🚢",
+        "meaning": "轮船",
+        "highlight": "sh"
+      },
+      {
+        "word": "shoe",
+        "picture": "👟",
+        "meaning": "鞋",
+        "highlight": "sh"
+      },
+      {
+        "word": "shell",
+        "picture": "🐚",
+        "meaning": "贝壳",
+        "highlight": "sh"
+      },
+      {
+        "word": "fish",
+        "picture": "🐟",
+        "meaning": "鱼",
+        "highlight": "sh"
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "title": [
+      "Two letters · ch",
+      "字母组合 ch"
+    ],
+    "cards": [
+      {
+        "word": "chair",
+        "picture": "🪑",
+        "meaning": "椅子",
+        "highlight": "ch"
+      },
+      {
+        "word": "cheese",
+        "picture": "🧀",
+        "meaning": "奶酪",
+        "highlight": "ch"
+      },
+      {
+        "word": "chick",
+        "picture": "🐥",
+        "meaning": "小鸡",
+        "highlight": "ch"
+      },
+      {
+        "word": "peach",
+        "picture": "🍑",
+        "meaning": "桃子",
+        "highlight": "ch"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Numbers 6–10",
+      "数字 6–10"
+    ],
+    "cards": [
+      {
+        "word": "six",
+        "picture": "6️⃣",
+        "meaning": "六"
+      },
+      {
+        "word": "seven",
+        "picture": "7️⃣",
+        "meaning": "七"
+      },
+      {
+        "word": "eight",
+        "picture": "8️⃣",
+        "meaning": "八"
+      },
+      {
+        "word": "nine",
+        "picture": "9️⃣",
+        "meaning": "九"
+      },
+      {
+        "word": "ten",
+        "picture": "🔟",
+        "meaning": "十"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Shapes",
+      "形状"
+    ],
+    "cards": [
+      {
+        "word": "circle",
+        "picture": "🔵",
+        "meaning": "圆形"
+      },
+      {
+        "word": "square",
+        "picture": "🟦",
+        "meaning": "正方形"
+      },
+      {
+        "word": "triangle",
+        "picture": "🔺",
+        "meaning": "三角形"
+      },
+      {
+        "word": "star",
+        "picture": "⭐",
+        "meaning": "星形"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "My face",
+      "我的脸"
+    ],
+    "cards": [
+      {
+        "word": "eyes",
+        "picture": "👀",
+        "meaning": "眼睛"
+      },
+      {
+        "word": "nose",
+        "picture": "👃",
+        "meaning": "鼻子"
+      },
+      {
+        "word": "mouth",
+        "picture": "👄",
+        "meaning": "嘴巴"
+      },
+      {
+        "word": "ears",
+        "picture": "👂",
+        "meaning": "耳朵"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "My family",
+      "我的家人"
+    ],
+    "cards": [
+      {
+        "word": "mom",
+        "picture": "👩",
+        "meaning": "妈妈"
+      },
+      {
+        "word": "dad",
+        "picture": "👨",
+        "meaning": "爸爸"
+      },
+      {
+        "word": "grandma",
+        "picture": "👵",
+        "meaning": "奶奶或外婆"
+      },
+      {
+        "word": "grandpa",
+        "picture": "👴",
+        "meaning": "爷爷或外公"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Get dressed",
+      "穿衣服"
+    ],
+    "cards": [
+      {
+        "word": "shirt",
+        "picture": "👕",
+        "meaning": "衬衫"
+      },
+      {
+        "word": "pants",
+        "picture": "👖",
+        "meaning": "裤子"
+      },
+      {
+        "word": "socks",
+        "picture": "🧦",
+        "meaning": "袜子"
+      },
+      {
+        "word": "shoes",
+        "picture": "👟",
+        "meaning": "鞋子"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "School things",
+      "学习用品"
+    ],
+    "cards": [
+      {
+        "word": "book",
+        "picture": "📖",
+        "meaning": "书"
+      },
+      {
+        "word": "pencil",
+        "picture": "✏️",
+        "meaning": "铅笔"
+      },
+      {
+        "word": "scissors",
+        "picture": "✂️",
+        "meaning": "剪刀"
+      },
+      {
+        "word": "backpack",
+        "picture": "🎒",
+        "meaning": "书包"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Fruit",
+      "水果"
+    ],
+    "cards": [
+      {
+        "word": "orange",
+        "picture": "🍊",
+        "meaning": "橙子"
+      },
+      {
+        "word": "pear",
+        "picture": "🍐",
+        "meaning": "梨"
+      },
+      {
+        "word": "grapes",
+        "picture": "🍇",
+        "meaning": "葡萄"
+      },
+      {
+        "word": "strawberry",
+        "picture": "🍓",
+        "meaning": "草莓"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Things that go",
+      "交通工具"
+    ],
+    "cards": [
+      {
+        "word": "car",
+        "picture": "🚗",
+        "meaning": "汽车"
+      },
+      {
+        "word": "bus",
+        "picture": "🚌",
+        "meaning": "公交车"
+      },
+      {
+        "word": "train",
+        "picture": "🚆",
+        "meaning": "火车"
+      },
+      {
+        "word": "bike",
+        "picture": "🚲",
+        "meaning": "自行车"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Weather",
+      "天气"
+    ],
+    "cards": [
+      {
+        "word": "sunny",
+        "picture": "☀️",
+        "meaning": "晴朗"
+      },
+      {
+        "word": "rainy",
+        "picture": "🌧️",
+        "meaning": "下雨"
+      },
+      {
+        "word": "cloudy",
+        "picture": "☁️",
+        "meaning": "多云"
+      },
+      {
+        "word": "snowy",
+        "picture": "🌨️",
+        "meaning": "下雪"
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "title": [
+      "Move and play",
+      "动起来"
+    ],
+    "cards": [
+      {
+        "word": "walk",
+        "picture": "🚶",
+        "meaning": "走"
+      },
+      {
+        "word": "swim",
+        "picture": "🏊",
+        "meaning": "游泳"
+      },
+      {
+        "word": "dance",
+        "picture": "💃",
+        "meaning": "跳舞"
+      },
+      {
+        "word": "clap",
+        "picture": "👏",
+        "meaning": "拍手"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "How do you feel?",
+      "你感觉怎么样？"
+    ],
+    "cards": [
+      {
+        "word": "I feel happy.",
+        "picture": "😊",
+        "meaning": "我觉得开心。"
+      },
+      {
+        "word": "I feel sad.",
+        "picture": "😢",
+        "meaning": "我觉得难过。"
+      },
+      {
+        "word": "I feel sleepy.",
+        "picture": "😴",
+        "meaning": "我觉得困。"
+      },
+      {
+        "word": "I feel hungry.",
+        "picture": "🍽️",
+        "meaning": "我觉得饿。"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "I like…",
+      "我喜欢……"
+    ],
+    "cards": [
+      {
+        "word": "I like apples.",
+        "picture": "🍎",
+        "meaning": "我喜欢苹果。"
+      },
+      {
+        "word": "I like cats.",
+        "picture": "🐱",
+        "meaning": "我喜欢猫。"
+      },
+      {
+        "word": "I like music.",
+        "picture": "🎵",
+        "meaning": "我喜欢音乐。"
+      },
+      {
+        "word": "I like books.",
+        "picture": "📚",
+        "meaning": "我喜欢书。"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "What is it?",
+      "这是什么？"
+    ],
+    "cards": [
+      {
+        "word": "It's a kite.",
+        "picture": "🪁",
+        "meaning": "这是风筝。"
+      },
+      {
+        "word": "It's a ball.",
+        "picture": "⚽",
+        "meaning": "这是球。"
+      },
+      {
+        "word": "It's a duck.",
+        "picture": "🦆",
+        "meaning": "这是鸭子。"
+      },
+      {
+        "word": "It's a cake.",
+        "picture": "🍰",
+        "meaning": "这是蛋糕。"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "Play together",
+      "一起玩"
+    ],
+    "cards": [
+      {
+        "word": "Let's draw!",
+        "picture": "🎨",
+        "meaning": "我们画画吧！"
+      },
+      {
+        "word": "Let's sing!",
+        "picture": "🎤",
+        "meaning": "我们唱歌吧！"
+      },
+      {
+        "word": "Let's read!",
+        "picture": "📖",
+        "meaning": "我们读书吧！"
+      },
+      {
+        "word": "Let's play ball!",
+        "picture": "🏀",
+        "meaning": "我们打球吧！"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "My day",
+      "我的一天"
+    ],
+    "cards": [
+      {
+        "word": "I wake up.",
+        "picture": "⏰",
+        "meaning": "我醒了。"
+      },
+      {
+        "word": "I brush my teeth.",
+        "picture": "🪥",
+        "meaning": "我刷牙。"
+      },
+      {
+        "word": "I eat breakfast.",
+        "picture": "🥣",
+        "meaning": "我吃早餐。"
+      },
+      {
+        "word": "I go to bed.",
+        "picture": "🛏️",
+        "meaning": "我去睡觉。"
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "title": [
+      "At the park",
+      "在公园"
+    ],
+    "cards": [
+      {
+        "word": "I see a tree.",
+        "picture": "🌳",
+        "meaning": "我看到一棵树。"
+      },
+      {
+        "word": "I see a bird.",
+        "picture": "🐦",
+        "meaning": "我看到一只鸟。"
+      },
+      {
+        "word": "I see a flower.",
+        "picture": "🌷",
+        "meaning": "我看到一朵花。"
+      },
+      {
+        "word": "I see a butterfly.",
+        "picture": "🦋",
+        "meaning": "我看到一只蝴蝶。"
+      }
+    ]
+  }
+]
