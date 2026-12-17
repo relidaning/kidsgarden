@@ -36,6 +36,24 @@ docker compose up --build -d --remove-orphans
 
 Open http://localhost:3010. Compose stores the SQLite database in the `practice-data` volume, which persists across restarts and container rebuilds. This setup uses its own database, including any data already in that Compose project's volume. To transfer records from an earlier version, use `docker compose exec kidsgarden kidsgarden claim-legacy USERNAME`. If a local copy is already running on port 3010, stop it before starting Compose.
 
+### Reuse local build images on a slow connection
+
+Prepare the Rust and Debian images once on the server using Docker's default builder.
+
+```sh
+docker build --target build-base -t kidsgarden-build-base:local .
+docker build --target runtime-base -t kidsgarden-runtime-base:local .
+```
+
+You can also prepare them on a machine with a faster connection and the same CPU architecture, transfer them with `docker save` and `docker load`, and keep them on the server. Set these values in the deployment checkout's Compose `.env` file.
+
+```dotenv
+KIDSGARDEN_BUILD_ENV=kidsgarden-build-base:local
+KIDSGARDEN_RUNTIME_ENV=kidsgarden-runtime-base:local
+```
+
+Subsequent `docker compose up -d --build kidsgarden` runs reuse the local images and the builder's Cargo cache. Cargo uses RSProxy only when a locked dependency is missing from the cache. Keep the local images and build cache between deployments. Rebuild the two base images when you want to refresh Rust or Debian packages.
+
 ## Deploy automatically on push
 
 The GitHub Actions workflow connects over SSH after each push to `master`. It pulls the latest `master` in the existing checkout and builds and starts `kidsgarden` on the server with Docker Compose.

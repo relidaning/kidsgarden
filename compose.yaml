@@ -1,6 +1,10 @@
 services:
   kidsgarden:
-    build: .
+    build:
+      context: .
+      args:
+        BUILD_ENV: ${KIDSGARDEN_BUILD_ENV:-build-base}
+        RUNTIME_ENV: ${KIDSGARDEN_RUNTIME_ENV:-runtime-base}
     ports:
       - "3010:3010"
     volumes:
