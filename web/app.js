@@ -103,7 +103,7 @@ const messages = {
 };
 
 const $ = id => document.getElementById(id);
-let language = navigator.language.toLowerCase().startsWith("zh") ? "zh-CN" : "en";
+let language = document.documentElement.lang;
 try {
   const saved = learningStorage.getItem("language");
   if (Object.hasOwn(messages, saved)) language = saved;

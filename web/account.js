@@ -28,7 +28,7 @@ const translations = {
     credentials: "用户名需包含 3 至 32 个字母、数字、连字符或下划线，密码至少需要 8 个字符。",
   },
 };
-let language = navigator.language.toLowerCase().startsWith("zh") ? "zh-CN" : "en";
+let language = document.documentElement.lang;
 let account;
 let registering = false;
 let loading = false;
