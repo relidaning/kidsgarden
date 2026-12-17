@@ -1,0 +1,50 @@
+name: Deploy kidsgarden
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: kidsgarden-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build and restart on the server
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_PORT: ${{ vars.DEPLOY_PORT || '22' }}
+        run: |
+          set -euo pipefail
+          : "${DEPLOY_HOST:?}" "${DEPLOY_USER:?}" "${DEPLOY_PATH:?}"
+          : "${DEPLOY_SSH_KEY:?}" "${DEPLOY_KNOWN_HOSTS:?}"
+          umask 077
+          ssh_files=$(mktemp -d)
+          trap 'rm -rf -- "$ssh_files"' EXIT
+          printf '%s\n' "$DEPLOY_SSH_KEY" > "$ssh_files/key"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$ssh_files/known_hosts"
+
+          {
+            printf 'set -euo pipefail\ncd -- %q\n' "$DEPLOY_PATH"
+            cat <<'REMOTE'
+          if [[ $(git branch --show-current) != master ]]; then
+            echo 'The deployment checkout must be on master.' >&2
+            exit 1
+          fi
+          git pull --ff-only origin master
+          docker compose up -d --build --wait kidsgarden
+          REMOTE
+          } | ssh -p "$DEPLOY_PORT" -i "$ssh_files/key" \
+            -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=15 \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$ssh_files/known_hosts" \
+            -l "$DEPLOY_USER" -- "$DEPLOY_HOST" bash -s

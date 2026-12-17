@@ -13,7 +13,9 @@ const mathLesson = (() => {
       level: level => `Level ${level}`, progress: (step, total) => `${step} of ${total}`,
       step: (first, next) => `Work from left to right. First make ${first}, then ${next}.`,
       add: (a, b) => `Start at ${a}. Count forward ${b}, or add tens and then ones.`,
-      sub: (a, b) => `Start at ${a}. Count back ${b}, or subtract tens and then ones.`,
+      sub: (a, b) => Number(b) < 10
+        ? `Start at ${a} and count back ${b} steps.`
+        : `Start at ${a}. Subtract the tens first, then the ones.`,
       times: (groups, size) => `Make ${groups} equal groups. Put ${size} in each group. Count the total.`,
       divide: (total, groups) => `Share ${total} equally among ${groups} groups. How many does each group get?`,
       inverse: equation => `Check by multiplying: ${equation}.`,
@@ -29,7 +31,9 @@ const mathLesson = (() => {
       level: level => `第 ${level} 关`, progress: (step, total) => `第 ${step} / ${total} 题`,
       step: (first, next) => `从左往右算。先算出 ${first}，再${next}。`,
       add: (a, b) => `从 ${a} 开始，往前数 ${b}，也可以先加十位，再加个位。`,
-      sub: (a, b) => `从 ${a} 开始，往回数 ${b}，也可以先减十位，再减个位。`,
+      sub: (a, b) => Number(b) < 10
+        ? `从 ${a} 开始，往回数 ${b} 步。`
+        : `从 ${a} 开始，先减去整十的部分，再减去剩下的个位数。`,
       times: (groups, size) => `摆出 ${groups} 个相等的小组，每组放 ${size} 个。数数一共有多少个。`,
       divide: (total, groups) => `把 ${total} 个物品平均分成 ${groups} 组。每组分到几个？`,
       inverse: equation => `用乘法验算：${equation}。`,

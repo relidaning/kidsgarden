@@ -36,6 +36,24 @@ docker compose up --build -d --remove-orphans
 
 Open http://localhost:3010. Compose stores the SQLite database in the `practice-data` volume, which persists across restarts and container rebuilds. This setup uses its own database, including any data already in that Compose project's volume. To transfer records from an earlier version, use `docker compose exec kidsgarden kidsgarden claim-legacy USERNAME`. If a local copy is already running on port 3010, stop it before starting Compose.
 
+## Deploy automatically on push
+
+The GitHub Actions workflow connects over SSH after each push to `master`. It pulls the latest `master` in the existing checkout and builds and starts `kidsgarden` on the server with Docker Compose.
+
+Use an SSH account that can pull from `origin` without prompting and run Docker Compose in the existing deployment checkout. Add a dedicated deployment key's public half to that account's `~/.ssh/authorized_keys`. The server must be reachable over SSH from the GitHub-hosted runner.
+
+Add these repository secrets under **Settings → Secrets and variables → Actions**.
+
+| Secret | Value |
+| --- | --- |
+| `DEPLOY_HOST` | Server hostname or IP address |
+| `DEPLOY_USER` | SSH account on the server |
+| `DEPLOY_PATH` | Absolute path to the existing Compose checkout on `master` |
+| `DEPLOY_SSH_KEY` | Private half of the deployment key, usable without a passphrase |
+| `DEPLOY_KNOWN_HOSTS` | Verified SSH host key entry for the server, including `[host]:port` for a custom port |
+
+If SSH uses a custom port, add `DEPLOY_PORT` as an Actions repository variable. The first push with the workflow triggers a deploy. You can also run **Deploy kidsgarden** from the Actions tab on `master`.
+
 ## Install as an app
 
 Open kidsgarden using HTTPS or on localhost. Use **Install app** when the browser offers it. On iPhone or iPad, use Safari's **Share → Add to Home Screen**. To install from another device on your network, serve the app through an HTTPS reverse proxy with a certificate the device trusts.
