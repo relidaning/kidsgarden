@@ -1,13 +1,20 @@
 FROM rust:bookworm AS build
 WORKDIR /build
+RUN apt-get update && apt-get install -y --no-install-recommends pkg-config libssl-dev \
+    && rm -rf /var/lib/apt/lists/*
 COPY Cargo.toml Cargo.lock ./
 COPY src/ src/
 COPY web/ web/
 COPY db/ db/
-RUN apt-get update && apt-get install -y --no-install-recommends pkg-config libssl-dev \
+# Force Cargo to rebuild the binary when Docker invalidates this layer, even
+# when the copied files are older than the cached build artifacts.
+RUN --mount=type=cache,id=kidsgarden-cargo-registry,target=/usr/local/cargo/registry,sharing=locked \
+    --mount=type=cache,id=kidsgarden-cargo-target,target=/build/target,sharing=locked \
+    touch src/main.rs \
     && cargo build --release --locked \
         --config 'source.crates-io.replace-with="rsproxy-sparse"' \
-        --config 'source.rsproxy-sparse.registry="sparse+https://rsproxy.cn/index/"'
+        --config 'source.rsproxy-sparse.registry="sparse+https://rsproxy.cn/index/"' \
+    && install -Dm755 target/release/kidsgarden /out/kidsgarden
 
 FROM debian:bookworm-slim
 RUN apt-get update && apt-get install -y --no-install-recommends libssl3 \
@@ -15,7 +22,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends libssl3 \
     && groupadd --gid 10001 kidsgarden \
     && useradd --uid 10001 --gid kidsgarden --no-create-home kidsgarden \
     && install -d -o kidsgarden -g kidsgarden /data /logs
-COPY --from=build /build/target/release/kidsgarden /usr/local/bin/kidsgarden
+COPY --from=build /out/kidsgarden /usr/local/bin/kidsgarden
 USER kidsgarden
 ENV MATH_DB=/data/practice.sqlite3 KIDSGARDEN_LOG_DIR=/logs
 EXPOSE 3010
